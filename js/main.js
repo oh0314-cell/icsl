@@ -6,7 +6,7 @@ const LAB = {
   short: "ICSL",
   name: "Intelligent Construction Safety Lab",
   univ: "Department of Safety Engineering, Incheon National University",
-  deptUrl: "https://www.inu.ac.kr",   // 안전공학과 홈페이지 주소로 바꾸세요
+  deptUrl: "https://www.inu.ac.kr/safety/index.do",   // 안전공학과 홈페이지
   univUrl: "https://www.inu.ac.kr",
   footer: "© 2026 Tae-Keun Oh · Intelligent Construction Safety Lab, Incheon National University"
 };
