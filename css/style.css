@@ -92,8 +92,8 @@ h2.section-title::after { content: ""; display: block; width: 48px; height: 3px;
 .card p { margin: 0; color: var(--muted); font-size: 15px; }
 
 /* ---------- People ---------- */
-.advisor { display: grid; grid-template-columns: 180px 1fr; gap: 32px; align-items: start; }
-.advisor img { border-radius: 10px; width: 160px; }
+.advisor { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: start; }
+.advisor img { border-radius: 10px; width: 200px; }
 .people { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .person { text-align: center; }
 .person img { border-radius: 50%; width: 130px; height: 130px; object-fit: cover; margin: 0 auto 10px; }
