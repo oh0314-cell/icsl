@@ -8,7 +8,7 @@ const LAB = {
   univ: "Intelligent Construction Safety Lab · 인천대학교 안전공학과",
   deptUrl: "https://www.inu.ac.kr/safety/index.do",   // 안전공학과 홈페이지
   univUrl: "https://www.inu.ac.kr",
-  footer: "© 2026 오태근 · 인천대학교 안전공학과 지능형건설안전연구실 (Intelligent Construction Safety Lab)"
+  footer: "© 2026 인천대학교 안전공학과 지능형건설안전연구실"
 };
 
 const MENU = [
@@ -48,9 +48,10 @@ const MENU = [
   header.className = "site-header";
   header.innerHTML = `
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <div class="brand-logo">${LAB.short}</div>
-        <div class="brand-text"><strong>${LAB.name}</strong><span>${LAB.univ}</span></div>
+      <a class="brand" href="index.html" aria-label="인천대학교 안전공학과 지능형건설안전연구실 홈">
+        <img class="inu-logo" src="images/inu-safety-logo.png" alt="인천대학교 안전공학과">
+        <span class="brand-divider"></span>
+        <div class="brand-text"><strong>${LAB.name}</strong><span>Intelligent Construction Safety Lab</span></div>
       </a>
       <button class="menu-toggle" aria-label="메뉴">☰</button>
       <nav class="nav"><ul>
@@ -63,7 +64,37 @@ const MENU = [
 
   const footer = document.createElement("footer");
   footer.className = "site-footer";
-  footer.innerHTML = `<div class="container">${LAB.footer}</div>`;
+  footer.innerHTML = `
+    <div class="footer-band"></div>
+    <div class="container footer-grid">
+      <div class="f-col">
+        <h4>인천대학교 지능형건설안전연구실</h4>
+        <p>(22012) 인천광역시 연수구 아카데미로 119<br>인천대학교 공과대학 C동 350호</p>
+        <p class="f-icon">☎ <a href="tel:032-835-8294">032-835-8294</a></p>
+        <p class="f-icon">✉ <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></p>
+        <p class="f-icon">📍 <a href="index.html#contact">오시는 길</a></p>
+      </div>
+      <div class="f-col">
+        <h4>바로가기</h4>
+        <a href="members.html">구성원</a>
+        <a href="research.html">연구과제</a>
+        <a href="publications.html">논문</a>
+        <a href="courses.html">강의</a>
+        <a href="notice.html">공지사항</a>
+        <a href="admission.html">입학안내</a>
+      </div>
+      <div class="f-col">
+        <h4>관련 사이트</h4>
+        <a href="${LAB.univUrl}" target="_blank" rel="noopener">인천대학교</a>
+        <a href="${LAB.deptUrl}" target="_blank" rel="noopener">인천대학교 안전공학과</a>
+        <a href="https://www.inu.ac.kr/graduate/index.do" target="_blank" rel="noopener">인천대학교 일반대학원</a>
+        <a href="https://industry.inu.ac.kr/industry/index.do" target="_blank" rel="noopener">인천대학교 공학대학원</a>
+      </div>
+      <div class="f-col f-brand">
+        <div class="f-logo"><span class="brand-logo">${LAB.short}</span><span><strong>지능형건설안전연구실</strong><br><small>Intelligent Construction Safety Lab</small></span></div>
+        <p>${LAB.footer}</p>
+      </div>
+    </div>`;
   document.body.append(footer);
 
   header.querySelector(".menu-toggle").addEventListener("click", () => {
