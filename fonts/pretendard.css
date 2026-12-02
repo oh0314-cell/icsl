@@ -1,0 +1,9 @@
+/* Pretendard (SIL Open Font License 1.1) — https://github.com/orioncactus/pretendard
+   한 개의 파일로 모든 한글·영문 글자를 담아, 일부 글자만 다른 글씨체로 보이는 문제를 막습니다. */
+@font-face {
+  font-family: 'Pretendard Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 45 920;
+  src: url('./PretendardVariable.woff2') format('woff2-variations');
+}
