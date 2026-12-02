@@ -126,6 +126,11 @@ h2.section-title::after { content: ""; display: block; width: 48px; height: 3px;
 .st-acc { background: #e8eef5; color: var(--primary); }
 .st-rev { background: #fff4e0; color: #a86400; }
 
+.more-pubs { margin-top: 6px; }
+.more-pubs > summary { cursor: pointer; color: var(--primary); font-weight: 600; font-size: 14px; }
+.more-pubs > summary:hover { text-decoration: underline; }
+.more-pubs[open] > summary { margin-bottom: 4px; }
+
 /* ---------- Publications ---------- */
 .pubs { padding-left: 22px; }
 .pubs li { margin-bottom: 12px; }
