@@ -56,7 +56,7 @@ img { max-width: 100%; display: block; }
 .brand-text strong { font-size: 18px !important; letter-spacing: -0.3px; }
 .brand-text span { font-size: 11.5px !important; letter-spacing: .2px; }
 .header-inner { height: 80px; }
-@media (max-width: 1100px) { .nav { top: 80px; } }
+@media (max-width: 1200px) { .nav { top: 80px; } }
 @media (max-width: 600px) { .inu-logo { height: 24px; } .brand-divider { height: 24px; } .brand-text strong { font-size: 14px !important; } .brand-text span { display: none; } }
 
 /* ---------- Hero ---------- */
@@ -258,7 +258,7 @@ details.notice { scroll-margin-top: 80px; }
 @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .menu-toggle { display: block; }
   .nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: #fff; box-shadow: 0 8px 16px rgba(0,0,0,.1); }
   .nav.open { display: block; }
@@ -280,3 +280,10 @@ details.notice { scroll-margin-top: 80px; }
 .lk.jr { background: #fff3e0; color: #b25e00; }
 .lk.kcil { background: #e8eef8; color: #0d3b6e; }
 .kci-toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #0d3b6e; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; z-index: 999; box-shadow: 0 4px 14px rgba(0,0,0,.2); }
+/* 언어 전환 버튼 (English / 한국어) */
+.nav li.lang a { border: 1px solid var(--line, #d5dbe3); border-radius: 999px; padding: 4px 12px !important; font-size: 13px; font-weight: 600; margin-left: 4px; }
+.nav li.lang a:hover { background: #0d3b6e; color: #fff; border-color: #0d3b6e; }
+.nav li.lang { display: flex; align-items: center; }
+.brand { flex-shrink: 0; }
+html[lang="en"] .nav > ul > li > a { padding: 10px 8px; font-size: 14.5px; }
+html[lang="en"] .nav ul { gap: 2px; }
