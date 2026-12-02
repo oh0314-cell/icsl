@@ -102,6 +102,18 @@ h2.section-title::after { content: ""; display: block; width: 48px; height: 3px;
 .person strong { display: block; }
 .person span { color: var(--muted); font-size: 14px; }
 
+.alumni { display: grid; gap: 20px; }
+.alum { display: grid; grid-template-columns: 120px 1fr; gap: 24px; align-items: start; background: #fff; border: 1px solid #e3e7ec; border-left: 4px solid var(--primary); border-radius: 10px; padding: 22px 24px; }
+.alum img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+.alum-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.alum-head strong { font-size: 19px; }
+.alum-degree { font-size: 12px; font-weight: 600; color: var(--primary); border: 1px solid var(--primary); border-radius: 4px; padding: 1px 8px; }
+.alum-now { margin: 6px 0 10px; color: var(--primary); font-weight: 600; }
+.alum-detail { list-style: none; padding: 0; margin: 0; font-size: 14.5px; color: #444; }
+.alum-detail li { display: grid; grid-template-columns: 64px 1fr; gap: 8px; margin-bottom: 4px; }
+.alum-detail b { color: var(--muted); font-weight: 600; }
+@media (max-width: 600px) { .alum { grid-template-columns: 1fr; } .alum img { width: 96px; height: 96px; } }
+
 /* ---------- Publications ---------- */
 .pubs { padding-left: 22px; }
 .pubs li { margin-bottom: 12px; }
