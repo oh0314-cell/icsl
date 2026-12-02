@@ -22,7 +22,10 @@ const MENU = [
       { label: "국제 학술지", href: "publications.html#international" },
       { label: "국내 학술지", href: "publications.html#domestic" },
       { label: "저서", href: "publications.html#books" } ] },
-  { label: "강의", href: "courses.html" },
+  { label: "강의", sub: [
+      { label: "학부", href: "courses.html#undergrad" },
+      { label: "일반대학원", href: "courses.html#grad" },
+      { label: "공학대학원", href: "courses.html#eng-grad" } ] },
   { label: "공지사항", href: "notice.html" },
   { label: "입학안내", href: "admission.html" }
 ];

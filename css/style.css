@@ -114,6 +114,13 @@ h2.section-title::after { content: ""; display: block; width: 48px; height: 3px;
 .alum-detail b { color: var(--muted); font-weight: 600; }
 @media (max-width: 600px) { .alum { grid-template-columns: 1fr; } .alum img { width: 96px; height: 96px; } }
 
+.alum-pubs summary { cursor: pointer; color: var(--primary); font-weight: 600; }
+.alum-pubs summary:hover { text-decoration: underline; }
+.alum-pubs .pub-h { margin: 10px 0 4px; font-weight: 600; color: var(--muted); font-size: 13.5px; }
+.alum-pubs ol { margin: 0; padding-left: 20px; }
+.alum-pubs li { margin-bottom: 4px; display: list-item; }
+.alum-head { gap: 8px; }
+
 /* ---------- Publications ---------- */
 .pubs { padding-left: 22px; }
 .pubs li { margin-bottom: 12px; }
@@ -161,6 +168,9 @@ details.notice { scroll-margin-top: 80px; }
 .news a { display: flex; align-items: center; gap: 12px; padding: 14px 8px; text-decoration: none; color: var(--text); flex-wrap: wrap; }
 .news a:hover { background: #fff; }
 .more { display: inline-block; margin-top: 14px; font-weight: 600; text-decoration: none; }
+
+.course-meta { margin: 0 0 6px !important; font-size: 13px !important; font-weight: 600; color: var(--accent) !important; }
+.course-en { margin: -4px 0 8px !important; font-size: 13px !important; font-style: italic; }
 
 /* ---------- Contact / Footer ---------- */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
