@@ -21,6 +21,7 @@ const MENU = [
   { label: "논문", sub: [
       { label: "국제 학술지", href: "publications.html#international" },
       { label: "국내 학술지", href: "publications.html#domestic" },
+      { label: "심사 중인 논문", href: "publications.html#under-review" },
       { label: "저서", href: "publications.html#books" } ] },
   { label: "강의", sub: [
       { label: "학부", href: "courses.html#undergrad" },

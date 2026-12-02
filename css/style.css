@@ -121,6 +121,11 @@ h2.section-title::after { content: ""; display: block; width: 48px; height: 3px;
 .alum-pubs li { margin-bottom: 4px; display: list-item; }
 .alum-head { gap: 8px; }
 
+.st { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 4px; margin-right: 4px; vertical-align: 1px; }
+.st-pub { background: #e6f4ea; color: #1e7b34; }
+.st-acc { background: #e8eef5; color: var(--primary); }
+.st-rev { background: #fff4e0; color: #a86400; }
+
 /* ---------- Publications ---------- */
 .pubs { padding-left: 22px; }
 .pubs li { margin-bottom: 12px; }
