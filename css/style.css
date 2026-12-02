@@ -277,3 +277,6 @@ details.notice { scroll-margin-top: 80px; }
   .brand-text strong { font-size: 14px; white-space: normal; }
   .advisor img { max-width: 200px; }
 }
+.lk.jr { background: #fff3e0; color: #b25e00; }
+.lk.kcil { background: #e8eef8; color: #0d3b6e; }
+.kci-toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: #0d3b6e; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; z-index: 999; box-shadow: 0 4px 14px rgba(0,0,0,.2); }

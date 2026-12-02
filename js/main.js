@@ -133,3 +133,22 @@ document.querySelectorAll(".slider").forEach((slider) => {
     }).join("");
   }).catch(() => { box.innerHTML = '<li><a href="notice.html">공지사항 전체 보기 →</a></li>'; });
 })();
+
+/* KCI 논문 링크: 제목을 복사하고 KCI 논문 검색 화면을 엽니다.
+   검색 결과 주소 형식이 확인되면 KCI_URL에 {q} 자리를 넣으면 바로 결과로 이동합니다. */
+(function () {
+  const KCI_URL = "https://www.kci.go.kr/kciportal/po/search/poArtiSear.kci";
+  function toast(msg) {
+    const t = document.createElement("div");
+    t.className = "kci-toast"; t.textContent = msg;
+    document.body.appendChild(t); setTimeout(() => t.remove(), 3500);
+  }
+  document.addEventListener("click", function (e) {
+    const a = e.target.closest("a.kci[data-kci]");
+    if (!a) return;
+    const title = a.getAttribute("data-kci");
+    if (KCI_URL.includes("{q}")) { a.href = KCI_URL.replace("{q}", encodeURIComponent(title)); return; }
+    try { navigator.clipboard && navigator.clipboard.writeText(title); } catch (err) {}
+    toast("논문 제목이 복사되었습니다. KCI 검색창에 붙여넣기(Ctrl+V) 하세요.");
+  });
+})();
