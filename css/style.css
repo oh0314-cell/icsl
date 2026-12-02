@@ -135,6 +135,11 @@ details.notice[open] summary { background: var(--bg-alt); }
 .status.open { background: #e6f4ea; color: #1e7b34; }
 .status.closed { background: #eee; color: #888; }
 .n-body { padding: 8px 20px 24px; word-break: keep-all; }
+details.notice { scroll-margin-top: 80px; }
+.n-share { margin-top: 24px; padding-top: 16px; border-top: 1px dashed #d5dbe2; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.n-share button { background: var(--primary); color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; font-size: 14px; cursor: pointer; }
+.n-share button:hover { background: var(--primary-dark); }
+.n-url { color: var(--muted); font-size: 13px; word-break: break-all; }
 .n-body h4 { margin: 20px 0 6px; color: var(--primary); }
 .n-body ul, .n-body ol { margin: 0; padding-left: 22px; }
 .n-body li { margin-bottom: 4px; }

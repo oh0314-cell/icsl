@@ -118,12 +118,31 @@
 
   <script src="js/main.js"></script>
   <script>
-    // 주소 끝에 #공지id 가 있으면 그 공지를 펼쳐서 보여줌
-    const target = location.hash && document.querySelector(location.hash);
-    if (target && target.tagName === "DETAILS") target.open = true;
-    // 공지가 하나뿐이면 기본으로 펼침
-    const all = document.querySelectorAll("details.notice");
-    if (all.length === 1) all[0].open = true;
+    // 1) 주소 끝에 #공지id 가 있으면 그 공지를 펼치고 그 위치로 이동
+    function openFromHash() {
+      const t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t && t.tagName === "DETAILS") { t.open = true; t.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    }
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
+
+    // 2) 각 공지 본문 맨 아래에 "공지 링크 복사" 버튼 자동 추가
+    document.querySelectorAll("details.notice").forEach((d) => {
+      const url = location.origin + location.pathname + "#" + d.id;
+      const bar = document.createElement("div");
+      bar.className = "n-share";
+      bar.innerHTML = `<button type="button">🔗 이 공지 링크 복사</button><span class="n-url">${url}</span>`;
+      const btn = bar.querySelector("button");
+      btn.onclick = async () => {
+        try { await navigator.clipboard.writeText(url); }
+        catch (e) { const r = document.createRange(); r.selectNode(bar.querySelector(".n-url")); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand("copy"); }
+        btn.textContent = "✔ 복사되었습니다";
+        setTimeout(() => (btn.textContent = "🔗 이 공지 링크 복사"), 2000);
+      };
+      d.querySelector(".n-body").appendChild(bar);
+      // 공지를 열면 주소창도 그 공지 주소로 바뀜 (그대로 복사해 공유 가능)
+      d.addEventListener("toggle", () => { if (d.open) history.replaceState(null, "", "#" + d.id); });
+    });
   </script>
 </body>
 </html>
