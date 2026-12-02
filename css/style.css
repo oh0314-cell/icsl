@@ -220,6 +220,23 @@ details.notice { scroll-margin-top: 80px; }
 .course-meta { margin: 0 0 6px !important; font-size: 13px !important; font-weight: 600; color: var(--accent) !important; }
 .course-en { margin: -4px 0 8px !important; font-size: 13px !important; font-style: italic; }
 
+.pub-tools-wrap { padding: 28px 0 0; }
+.pub-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.pf-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.pf-btns button { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid #cfd8e3; background: #fff; color: var(--primary); cursor: pointer; }
+.pf-btns button:hover { border-color: var(--primary); }
+.pf-btns button.on { background: var(--primary); color: #fff; border-color: var(--primary); }
+#pf-q { font: inherit; font-size: 14px; padding: 8px 14px; border: 1px solid #cfd8e3; border-radius: 8px; min-width: 260px; }
+#pf-q:focus { outline: 2px solid #9db7d3; border-color: var(--primary); }
+.pf-count { margin: 12px 0 0; font-weight: 600; color: var(--primary); font-size: 14px; }
+.pf-note { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.pubs a.pt { color: var(--text); text-decoration: none; }
+.pubs a.pt:hover { color: var(--primary); text-decoration: underline; }
+.lk { font-size: 10.5px; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-left: 2px; vertical-align: 1px; }
+.lk.doi { background: #e6f4ea; color: #1e7b34; }
+.lk.sch { background: #eef1f5; color: #6b7785; }
+@media (max-width: 600px) { #pf-q { min-width: 0; width: 100%; } }
+
 /* ---------- Contact / Footer ---------- */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .map { width: 100%; height: 280px; border: 0; border-radius: 10px; }
