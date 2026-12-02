@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>공지사항 | 지능형건설안전연구실</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-hero"><div class="container"><h1>공지사항</h1></div></div>
+
+  <section>
+    <div class="container">
+      <!--
+        새 공지 추가 방법:
+        아래 <details class="notice"> ... </details> 블록 하나를 통째로 복사해서
+        목록 맨 위에 붙여 넣고 id, 날짜, 분류, 제목, 본문을 바꾸세요.
+        - 분류(tag): 모집 / 소식 / 수상 / 학회 등 자유롭게
+        - 상태(status): <span class="status open">모집 중</span> 또는
+                        <span class="status closed">마감</span> (모집 공고가 아니면 지우세요)
+        - 맨 위 3개가 홈 화면 Latest News에 자동으로 표시됩니다.
+      -->
+      <div class="notice-list">
+
+        <details class="notice" id="researcher-recruit">
+          <summary>
+            <span class="n-date">2026.12.02</span>
+            <span class="n-tag">모집</span>
+            <span class="n-title">지능형건설안전연구실(ICSL) 연구원 모집</span>
+            <span class="status open">상시 모집</span>
+          </summary>
+          <div class="n-body">
+            <p>인천대학교 안전공학과 지능형건설안전연구실(지도교수: 오태근)에서 연구과제를 함께 수행할 연구원을 모집합니다. 건설안전과 인공지능 연구에 관심 있는 분들의 많은 지원 바랍니다.</p>
+
+            <h4>○ 모집 내용</h4>
+            <ul>
+              <li>모집 분야: 연구원 (학사·석사 학위 소지자)</li>
+              <li>모집 인원: 1~2명</li>
+              <li>자격: 안전공학, 토목·건축공학, 컴퓨터공학 등 관련 전공 학사 이상 (졸업 예정자 포함)</li>
+              <li>근무 형태: 전일제 (근무 시간은 면담 시 협의)</li>
+              <li>급여: 학내 기준에 따라 면담 시 협의</li>
+            </ul>
+
+            <h4>○ 주요 업무</h4>
+            <ul>
+              <li>국가 연구과제 및 공공기관 용역 수행</li>
+              <li>건설현장 영상·센서 데이터 수집, 구축, 분석</li>
+              <li>AI 모델 개발과 실험 (컴퓨터 비전, LLM 등)</li>
+              <li>연구 보고서와 논문 작성 지원</li>
+            </ul>
+            <p class="muted">※ Python, 딥러닝, 데이터 분석 경험자 우대. 연구원으로 근무하며 대학원 진학도 함께 상담할 수 있습니다.</p>
+
+            <h4>○ 모집 기간</h4>
+            <ul><li>상시 모집</li></ul>
+
+            <h4>○ 지원 방법</h4>
+            <ul><li>이메일로 연락 주세요: <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a> (오태근 교수)</li></ul>
+
+            <h4>○ 근무 장소</h4>
+            <ul><li>지능형건설안전연구실 (공과대학 C동 350호)</li></ul>
+
+            <h4>○ 문의</h4>
+            <ul><li>오태근 교수: 032-835-8294 / <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></li></ul>
+          </div>
+        </details>
+
+        <details class="notice" id="undergrad-recruit">
+          <summary>
+            <span class="n-date">2026.12.02</span>
+            <span class="n-tag">모집</span>
+            <span class="n-title">지능형건설안전연구실(ICSL) 학부연구생 모집</span>
+            <span class="status open">상시 모집</span>
+          </summary>
+          <div class="n-body">
+            <p>인천대학교 안전공학과 지능형건설안전연구실(Intelligent Construction Safety Lab, 지도교수: 오태근)에서 학부연구생을 모집합니다. 건설안전과 인공지능 연구에 관심 있는 학생들의 많은 지원 바랍니다.</p>
+
+            <h4>○ 모집 내용</h4>
+            <ul>
+              <li>모집 인원: 2명 내외</li>
+              <li>대상: 안전공학과 학부 2~4학년 (대학원 진학에 관심 있는 학생 환영)</li>
+              <li>근무 시간: 수업 일정을 고려하여 면담 시 협의</li>
+              <li>급여: 월 100만 원</li>
+            </ul>
+
+            <h4>○ 모집 기간</h4>
+            <ul><li>상시 모집</li></ul>
+
+            <h4>○ 지원 방법</h4>
+            <ul><li>이메일로 연락 주세요: <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a> (오태근 교수)</li></ul>
+
+            <h4>○ 주요 연구 분야</h4>
+            <ol>
+              <li><strong>AI 기반 건설현장 안전 모니터링</strong>: 영상 기반 위험 탐지(추락, 보호구 착용, 장비–근로자 근접), 비전–언어 모델(VLM) 활용</li>
+              <li><strong>웨어러블 센서 기반 근로자 안전·건강 분석</strong>: IMU 센서를 이용한 위험 자세 인식, 인간공학적 위험 평가</li>
+              <li><strong>생성형 AI 활용 건설안전 연구</strong>: 대규모 언어모델(LLM)을 이용한 사고 예측과 유해·위험요인 식별</li>
+              <li><strong>스마트 건설안전기술과 AR/VR</strong>: 원격조종 인터페이스, 가상현실 안전교육</li>
+            </ol>
+            <p class="muted">※ Python이나 딥러닝 경험이 있으면 우대하지만, 없어도 괜찮습니다. 연구실에서 함께 배워 나갑니다.</p>
+
+            <h4>○ 지원 사항</h4>
+            <ul>
+              <li>개인 연구 공간 제공</li>
+              <li>논문, 학회 발표 등 연구 성과를 낼 기회</li>
+              <li>대학원 진학과 진로 상담</li>
+            </ul>
+
+            <h4>○ 근무 장소</h4>
+            <ul><li>지능형건설안전연구실 (공과대학 C동 350호)</li></ul>
+
+            <h4>○ 문의</h4>
+            <ul><li>오태근 교수: 032-835-8294 / <a href="mailto:tkoh@inu.ac.kr">tkoh@inu.ac.kr</a></li></ul>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+  <script>
+    // 주소 끝에 #공지id 가 있으면 그 공지를 펼쳐서 보여줌
+    const target = location.hash && document.querySelector(location.hash);
+    if (target && target.tagName === "DETAILS") target.open = true;
+    // 공지가 하나뿐이면 기본으로 펼침
+    const all = document.querySelectorAll("details.notice");
+    if (all.length === 1) all[0].open = true;
+  </script>
+</body>
+</html>
