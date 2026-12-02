@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oh0314-cell.github.io/icsl/sitemap.xml
