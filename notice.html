@@ -61,12 +61,19 @@
 
             <h4>○ 날짜 체크하기</h4>
             <p>가능한 날짜를 <strong>모두</strong> 선택해 주세요. (중복 선택 가능)</p>
-            <iframe class="notice-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRgK81fymdAFUc4QBdH89R__w6l8sIWjRTcbSCnaTv9RQ5fQ/viewform?embedded=true" height="1100" loading="lazy" title="송년회 날짜 조사">로딩 중…</iframe>
+            <iframe class="notice-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRgK81fymdAFUc4QBdH89R__w6l8sIWjRTcbSCnaTv9RQ5fQ/viewform?embedded=true" height="900" loading="lazy" title="송년회 날짜 조사" id="party-form">로딩 중…</iframe>
             <p><a class="btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLScRgK81fymdAFUc4QBdH89R__w6l8sIWjRTcbSCnaTv9RQ5fQ/viewform" target="_blank" rel="noopener">새 창에서 날짜 체크하기 →</a></p>
 
             <h4>○ 현재 날짜별 가능 인원</h4>
-            <div class="chart-wrap"><iframe class="notice-frame" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQdEw-9FOe_-sgOocpcJRpLOJjgG8VGRqMLXVhBGYAF-f76ol68JrPgHyD7pjAhSNneWYvAdq_8Qr_P/pubchart?oid=482497462&amp;format=interactive" height="380" scrolling="no" loading="lazy" title="날짜별 가능 인원"></iframe></div>
-            <p class="muted" style="font-size:13px">응답이 들어오면 몇 분 안에 자동으로 갱신됩니다. 응답자 이름은 공개되지 않습니다.</p>
+            <div id="party-chart" class="pchart" data-src="https://script.google.com/macros/s/AKfycbxIsbKKRIA1GLsWw7lEwwUJ6lg-AaxPcueOKxzCLZylUrITfH1vwOega6liMm2i4AEi/exec">
+              <div class="pc-row"><span class="pc-d">1/2(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/9(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/16(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/23(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <div class="pc-row"><span class="pc-d">1/30(토)</span><span class="pc-bar"><i style="width:0"></i></span><b>0</b></div>
+              <p class="pc-meta">응답 <span class="pc-n">0</span>명 · <span class="pc-t">불러오는 중…</span></p>
+            </div>
+            <p class="muted" style="font-size:13px">응답을 제출하면 그래프가 바로 갱신됩니다. 응답자 이름은 공개되지 않습니다.</p>
 
             <h4>○ 일정</h4>
             <ul>
@@ -173,6 +180,28 @@
     </div>
   </section>
 
+    <script>
+  /* 송년회 날짜별 인원: 구글 Apps Script 웹 앱에서 실시간으로 받아 막대로 그림 */
+  (function(){
+    const box=document.getElementById("party-chart"); if(!box) return;
+    const src=box.dataset.src; if(!src||src==="WEBAPP_URL") return;
+    function draw(d){
+      const max=Math.max(1,...d.dates.map(x=>x.count)); const top=Math.max(...d.dates.map(x=>x.count));
+      const rows=box.querySelectorAll(".pc-row");
+      d.dates.forEach((x,k)=>{ const r=rows[k]; if(!r) return;
+        r.querySelector(".pc-d").textContent=x.date;
+        r.querySelector("i").style.width=(x.count/max*100)+"%";
+        r.querySelector("b").textContent=x.count;
+        r.classList.toggle("top", x.count>0 && x.count===top); });
+      box.querySelector(".pc-n").textContent=d.responses;
+      box.querySelector(".pc-t").textContent=new Date().toLocaleTimeString("ko-KR",{hour:"2-digit",minute:"2-digit",second:"2-digit"})+" 기준";
+    }
+    function load(){ fetch(src+"?t="+Date.now()).then(r=>r.json()).then(draw).catch(()=>{ box.querySelector(".pc-t").textContent="잠시 후 다시 시도합니다"; }); }
+    load(); setInterval(load, 15000);
+    const fr=document.getElementById("party-form"); let n=0;
+    if(fr) fr.addEventListener("load",()=>{ if(++n>1){ setTimeout(load,1500); setTimeout(load,5000); } });
+  })();
+  </script>
   <script src="js/main.js"></script>
   <script>
     // 1) 주소 끝에 #공지id 가 있으면 그 공지를 펼치고 그 위치로 이동

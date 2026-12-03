@@ -303,3 +303,12 @@ html[lang="en"] .nav ul { gap: 2px; }
 .btn-cta:hover { opacity: .9; }
 .notice-frame { width: 100%; border: 0; border-radius: 10px; background: #fff; }
 .chart-wrap { max-width: 680px; }
+/* 송년회 실시간 막대그래프 */
+.pchart { max-width: 620px; border: 1px solid #e3e8ef; border-radius: 10px; padding: 18px 20px 12px; background: #fff; margin: 8px 0; }
+.pc-row { display: grid; grid-template-columns: 76px 1fr 32px; align-items: center; gap: 10px; margin: 8px 0; font-size: 14px; }
+.pc-row b { text-align: right; color: var(--primary); }
+.pc-bar { height: 22px; background: #eef3f9; border-radius: 6px; overflow: hidden; }
+.pc-bar i { display: block; height: 100%; background: #8aa6c8; border-radius: 6px; transition: width .6s; }
+.pc-row.top .pc-bar i { background: var(--primary); }
+.pc-row.top .pc-d { font-weight: 700; color: var(--primary); }
+.pc-meta { margin: 10px 0 0; font-size: 12px; color: var(--muted); text-align: right; }
