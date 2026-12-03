@@ -287,3 +287,4 @@ details.notice { scroll-margin-top: 80px; }
 .brand { flex-shrink: 0; }
 html[lang="en"] .nav > ul > li > a { padding: 10px 8px; font-size: 14.5px; }
 html[lang="en"] .nav ul { gap: 2px; }
+.pubs .au { color: #333; } .pubs .au b { color: #0d3b6e; }
