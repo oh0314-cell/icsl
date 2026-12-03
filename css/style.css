@@ -294,3 +294,12 @@ html[lang="en"] .nav ul { gap: 2px; }
 .th-tag.ms { background: #e8eef5; color: #3b4a5c; }
 .pubs .th-en { color: var(--muted); font-size: 0.93em; }
 #theses { padding-top: 8px; }
+/* 행사 공지 */
+.date-chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.date-chips li { background: #eef3f9; color: var(--primary); font-weight: 600; padding: 6px 14px; border-radius: 999px; font-size: 14px; }
+.embed-ph { border: 2px dashed #c9d4e2; border-radius: 10px; padding: 48px 16px; text-align: center; color: var(--muted); background: #fafcfe; margin: 8px 0 12px; }
+.embed-ph.short { padding: 32px 16px; }
+.btn-cta { display: inline-block; background: var(--primary); color: #fff !important; text-decoration: none; padding: 9px 18px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+.btn-cta:hover { opacity: .9; }
+.notice-frame { width: 100%; border: 0; border-radius: 10px; background: #fff; }
+.chart-wrap { max-width: 680px; }
