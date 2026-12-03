@@ -29,12 +29,10 @@ const MENU = EN ? [
       { label: "Alumni", href: "members.html#alumni" } ] },
   { label: "Projects", href: "research.html" },
   { label: "Publications", sub: [
-      { label: "International Journals", href: "publications.html#international" },
-      { label: "Domestic Journals", href: "publications.html#domestic" },
-      { label: "Conference Papers", href: "publications.html#conference" },
+      { label: "Journals", href: "publications.html" },
+      { label: "Conferences", href: "conference.html" },
       { label: "Theses", href: "theses.html" },
-      { label: "Under Review", href: "publications.html#under-review" },
-      { label: "Books", href: "publications.html#books" } ] },
+      { label: "Books", href: "books.html" } ] },
   { label: "Teaching", sub: [
       { label: "Undergraduate", href: "courses.html#undergrad" },
       { label: "Graduate School", href: "courses.html#grad" },
@@ -49,12 +47,10 @@ const MENU = EN ? [
       { label: "졸업생", href: "members.html#alumni" } ] },
   { label: "연구과제", href: "research.html" },
   { label: "논문", sub: [
-      { label: "국제 학술지", href: "publications.html#international" },
-      { label: "국내 학술지", href: "publications.html#domestic" },
-      { label: "학술대회", href: "publications.html#conference" },
+      { label: "학술지", href: "publications.html" },
+      { label: "학술대회", href: "conference.html" },
       { label: "학위논문", href: "theses.html" },
-      { label: "심사 중인 논문", href: "publications.html#under-review" },
-      { label: "저서", href: "publications.html#books" } ] },
+      { label: "저서", href: "books.html" } ] },
   { label: "강의", sub: [
       { label: "학부", href: "courses.html#undergrad" },
       { label: "일반대학원", href: "courses.html#grad" },

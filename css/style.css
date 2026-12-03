@@ -312,3 +312,12 @@ html[lang="en"] .nav ul { gap: 2px; }
 .pc-row.top .pc-bar i { background: var(--primary); }
 .pc-row.top .pc-d { font-weight: 700; color: var(--primary); }
 .pc-meta { margin: 10px 0 0; font-size: 12px; color: var(--muted); text-align: right; }
+
+/* 논문 탭 (학술지 / 학술대회 / 학위논문 / 저서) */
+.pub-tabs { border-bottom: 1px solid #dfe5ec; background: #fff; position: sticky; top: 0; z-index: 5; }
+.pub-tabs .container { display: flex; gap: 4px; overflow-x: auto; }
+.pub-tabs a { padding: 16px 26px; font-weight: 600; font-size: 16px; color: #667; text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.pub-tabs a:hover { color: var(--primary); }
+.pub-tabs a.on { color: var(--primary); border-bottom-color: var(--primary); }
+.pub-tabs a small { font-weight: 500; color: #99a; margin-left: 6px; font-size: 13px; }
+@media (max-width: 600px) { .pub-tabs a { padding: 14px 14px; font-size: 15px; } }
