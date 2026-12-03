@@ -288,3 +288,9 @@ details.notice { scroll-margin-top: 80px; }
 html[lang="en"] .nav > ul > li > a { padding: 10px 8px; font-size: 14.5px; }
 html[lang="en"] .nav ul { gap: 2px; }
 .pubs .au { color: #333; } .pubs .au b { color: #0d3b6e; }
+/* 학위논문 페이지 */
+.th-tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 10px; vertical-align: 1px; margin-right: 2px; }
+.th-tag.phd { background: var(--primary); color: #fff; }
+.th-tag.ms { background: #e8eef5; color: #3b4a5c; }
+.pubs .th-en { color: var(--muted); font-size: 0.93em; }
+#theses { padding-top: 8px; }
