@@ -159,9 +159,20 @@ const MENU = EN ? [
     </div>`;
   document.body.append(footer);
 
-  header.querySelector(".menu-toggle").addEventListener("click", () => {
-    header.querySelector(".nav").classList.toggle("open");
-  });
+  const nav = header.querySelector(".nav");
+  const toggle = header.querySelector(".menu-toggle");
+  const setOpen = (on) => {
+    nav.classList.toggle("open", on);
+    toggle.textContent = on ? "✕" : "☰";
+    toggle.setAttribute("aria-expanded", on ? "true" : "false");
+  };
+  toggle.addEventListener("click", (e) => { e.stopPropagation(); setOpen(!nav.classList.contains("open")); });
+  // 메뉴 안의 링크를 누르면(같은 페이지 안 이동 포함) 메뉴를 닫음
+  nav.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+  // 메뉴 바깥을 누르면 닫음
+  document.addEventListener("click", (e) => { if (nav.classList.contains("open") && !header.contains(e.target)) setOpen(false); });
+  // 뒤로가기로 돌아왔을 때 메뉴가 열린 채 남지 않게
+  window.addEventListener("pageshow", () => setOpen(false));
 })();
 
 /* ---------- 슬라이드쇼 ---------- */

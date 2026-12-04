@@ -322,3 +322,10 @@ html[lang="en"] .nav ul { gap: 2px; }
 .pub-tabs a.on { color: var(--primary); border-bottom-color: var(--primary); }
 .pub-tabs a small { font-weight: 500; color: #99a; margin-left: 6px; font-size: 13px; }
 @media (max-width: 600px) { .pub-tabs a { padding: 14px 14px; font-size: 15px; } }
+
+/* 모바일 메뉴: 화면보다 길면 메뉴 안에서 스크롤, 탭 막대는 머리말 아래에 붙음 */
+@media (max-width: 1200px) {
+  .nav { max-height: calc(100vh - 83px); max-height: calc(100dvh - 83px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .nav .has-sub:hover .sub, .nav .has-sub:focus-within .sub { display: flex; }
+  .pub-tabs { top: 83px; }
+}
