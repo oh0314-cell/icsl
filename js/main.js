@@ -119,7 +119,7 @@ const MENU = EN ? [
         <h4>Related Sites</h4>
         <a href="${LAB.univUrl}" target="_blank" rel="noopener">Incheon National University</a>
         <a href="${LAB.deptUrl}" target="_blank" rel="noopener">Dept. of Safety Engineering</a>
-        <a href="https://www.inu.ac.kr/graduate/index.do" target="_blank" rel="noopener">INU Graduate School</a>
+        <a href="https://inu.ac.kr/grad/index.do" target="_blank" rel="noopener">INU Graduate School</a>
         <a href="https://industry.inu.ac.kr/industry/index.do" target="_blank" rel="noopener">INU Graduate School of Engineering</a>
       </div>
       <div class="f-col f-brand">
@@ -149,7 +149,7 @@ const MENU = EN ? [
         <h4>관련 사이트</h4>
         <a href="${LAB.univUrl}" target="_blank" rel="noopener">인천대학교</a>
         <a href="${LAB.deptUrl}" target="_blank" rel="noopener">인천대학교 안전공학과</a>
-        <a href="https://www.inu.ac.kr/graduate/index.do" target="_blank" rel="noopener">인천대학교 일반대학원</a>
+        <a href="https://inu.ac.kr/grad/index.do" target="_blank" rel="noopener">인천대학교 일반대학원</a>
         <a href="https://industry.inu.ac.kr/industry/index.do" target="_blank" rel="noopener">인천대학교 공학대학원</a>
       </div>
       <div class="f-col f-brand">
